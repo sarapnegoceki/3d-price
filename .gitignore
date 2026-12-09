@@ -1,0 +1,26 @@
+# Arquivos locais e dependencias
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+.vscode/
+.idea/
+
+# Credenciais e configuracoes privadas
+.env
+.env.*
+!.env.example
+credentials*.json
+*service-account*.json
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+firebase-config*.js
+firebaseConfig*.js
+*.pem
+*.key
+secrets/
+
+# Backups locais podem conter dados de clientes
+3d-price-backup*.json
+3d-price-orcamentos*.csv
+*.zip
